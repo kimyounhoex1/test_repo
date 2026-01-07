@@ -16,7 +16,7 @@ class Animal {
     }
     void view_stat() {
       std::cout << "이 동물의 food    :" << food << std::endl;
-      std::cout << "이 동물의 wieght  :" << weight << std::endl;
+      std::cout << "이 동물의 wieght  :"  << weight << std::endl;
     }
 };
   
