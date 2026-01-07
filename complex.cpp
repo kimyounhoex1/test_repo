@@ -170,7 +170,7 @@ int main() {
     a.println();
     a = a - "1.2 -i1.823";
     a.println();
-    a = a * "2.3+i22";
+    a = a * "2.3+i22"; 
     a.println();
     a = a / "-12+i55";
     a.println();
